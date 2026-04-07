@@ -22,7 +22,7 @@ Hindsight logs every tool invocation (file edits, shell commands, searches, etc.
 ### Using the install script
 
 ```bash
-git clone <repo-url> Hindsight
+git clone https://github.com/mhuisi/hindsight.git Hindsight
 cd Hindsight
 bash install.sh
 ```
